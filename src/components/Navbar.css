@@ -1,0 +1,11 @@
+ul{
+    display: flex;
+    gap: 30px;
+    list-style: none;
+    background-color: rgb(209, 122, 81);
+    padding: 20px;
+    border-radius: 20px;
+    color: wheat;
+    justify-content: center;
+}
+
